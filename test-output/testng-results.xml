@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="3" passed="3" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-12-30T14:17:10 IST" name="Default suite" finished-at="2025-12-30T14:17:28 IST" duration-ms="18120">
+    <groups>
+    </groups>
+    <test started-at="2025-12-30T14:17:10 IST" name="Default test" finished-at="2025-12-30T14:17:28 IST" duration-ms="18120">
+      <class name="com.DataDrivenTestingThroughTestNG.Data_Driven_Testing">
+        <test-method signature="Browser(java.lang.String,java.lang.String)[pri:0, instance:com.DataDrivenTestingThroughTestNG.Data_Driven_Testing@3fc2959f]" started-at="2025-12-30T14:17:10 IST" name="Browser" data-provider="EasyCalculation" finished-at="2025-12-30T14:17:17 IST" duration-ms="6434" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[9740673180]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[raghubn]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Browser -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.DataDrivenTestingThroughTestNG.Data_Driven_Testing@3fc2959f]" started-at="2025-12-30T14:17:17 IST" name="tearDown" finished-at="2025-12-30T14:17:17 IST" duration-ms="312" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method signature="Browser(java.lang.String,java.lang.String)[pri:0, instance:com.DataDrivenTestingThroughTestNG.Data_Driven_Testing@3fc2959f]" started-at="2025-12-30T14:17:17 IST" name="Browser" data-provider="EasyCalculation" finished-at="2025-12-30T14:17:23 IST" duration-ms="5753" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[9740673180]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[raghubn@123]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Browser -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.DataDrivenTestingThroughTestNG.Data_Driven_Testing@3fc2959f]" started-at="2025-12-30T14:17:23 IST" name="tearDown" finished-at="2025-12-30T14:17:23 IST" duration-ms="307" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method signature="Browser(java.lang.String,java.lang.String)[pri:0, instance:com.DataDrivenTestingThroughTestNG.Data_Driven_Testing@3fc2959f]" started-at="2025-12-30T14:17:23 IST" name="Browser" data-provider="EasyCalculation" finished-at="2025-12-30T14:17:28 IST" duration-ms="4959" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[raghubn2]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[raghubn]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Browser -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.DataDrivenTestingThroughTestNG.Data_Driven_Testing@3fc2959f]" started-at="2025-12-30T14:17:28 IST" name="tearDown" finished-at="2025-12-30T14:17:28 IST" duration-ms="295" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.DataDrivenTestingThroughTestNG.Data_Driven_Testing -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
